@@ -1,4 +1,7 @@
+2026/DEC/01 SCM 2
+- Stupid Typo
 
+2026/DEC/01 SCM
 - Gave separate recruitment source for Iron wolf and Engra so that they have their own pool of dogs
 - Changed hkrul_vroth_horse to use wh3_dlc20_marauder_horsemen_all unit_set since custom one was missing+compatibility issue
 
