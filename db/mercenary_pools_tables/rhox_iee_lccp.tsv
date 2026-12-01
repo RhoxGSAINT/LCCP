@@ -1,0 +1,4 @@
+key	recruitment_source	ui_recruitment_info
+#mercenary_pools_tables;1;db/mercenary_pools_tables/rhox_iee_lccp		
+rhox_engra_chs_province_pool	rhox_engra_chs_province	raise_dead
+rhox_iron_wolves_chs_province_pool	rhox_iron_wolves_chs_province	raise_dead

@@ -785,9 +785,9 @@ local rhox_iee_list={
             for i=0,region_list:num_items()-1 do
                 local region= region_list:item_at(i)
                 for key, unit in pairs(rhox_province_chaos_units) do
-                    cm:add_unit_to_province_mercenary_pool(region, key, "wh3_dlc20_chs_province_pool", unit[1], unit[2], unit[3], 1, "", "wh_main_sc_chs_chaos", "", false, key.."_province_pool")
+                    cm:add_unit_to_province_mercenary_pool(region, key, "rhox_engra_chs_province", unit[1], unit[2], unit[3], 1, faction_key, "", "", false, key.."_province_pool")
                 end
-            end--it has to be a subculture since one province can have only one main unit per region
+            end--entries are keyed by (unit, source), so a faction-specific source keeps them separate from other factions
         end,
         first_tick = function(faction, faction_key) 
             cm:add_pooled_resource_changed_listener_by_faction(
@@ -1069,13 +1069,13 @@ local rhox_iee_list={
                 cm:heal_garrison(transferred_region_cqi)
             end
             
-            --[[local region_list = cm:model():world():region_manager():region_list()
+            local region_list = cm:model():world():region_manager():region_list()
             for i=0,region_list:num_items()-1 do
                 local region= region_list:item_at(i)
                 for key, unit in pairs(rhox_province_chaos_units) do
-                    cm:add_unit_to_province_mercenary_pool(region, key, "raise_dead", unit[1], unit[2], unit[3], 1, faction_key, "", "", false, "wh3_dlc20_chs_province_pool")
+                    cm:add_unit_to_province_mercenary_pool(region, key, "rhox_iron_wolves_chs_province", unit[1], unit[2], unit[3], 1, faction_key, "", "", false, key.."_province_pool")
                 end
-            end--]]--one province can have only one main unit in the province pool, so it's added as subculture, and added via Engra
+            end--entries are keyed by (unit, source), so a faction-specific source keeps them separate from other factions
         end,
         first_tick = function(faction, faction_key) 
         end
