@@ -826,6 +826,11 @@ function rhox_torinubar_attach_battle_to_dilemma(
             --if battle option is chosen
             core:remove_listener("rhox_torinubar_cth_DilemmaChoiceMadeEvent_" .. faction_key);
 
+            --battle was avoided, remove the spawned enemy army and re-enable the event feed
+            if attacking_force ~= nil and choice ~= 0 then
+                caravans:cleanup_post_battle();
+            end
+
             if choice == 3 then
                 return;
             end
@@ -855,7 +860,7 @@ function rhox_torinubar_attach_battle_to_dilemma(
                 caravans:create_caravan_battle(caravan, enemy_force_cqi, x, y, is_ambush);
                 custom_option();
             end
-            if (choice ~= 0 and not move_dilemma_one[dilemma_name]) or (choice == 0 and attacking_force == nil and not not_move_dilemmas[dilemma_name]) then
+            if (choice ~= 0 and not move_dilemma_one[dilemma_name]) or (choice == 0 and not not_move_dilemmas[dilemma_name]) then
                 cm:move_caravan(caravan);
             end
 
@@ -1079,7 +1084,9 @@ local function rhox_torinubar_start_listeners()
         "rhox_torinubar_caravan_waylay_query",
         "QueryShouldWaylayCaravan",
         function(context)
+            --only one caravan per faction gets an event each turn, chosen by the vanilla script
             return context:faction():is_human() and context:faction():name() == torinubar_faction_key
+                and context:caravan():caravan_force():command_queue_index() == cm:get_saved_value("chosen_caravan_master_" .. context:faction():name())
         end,
         function(context)
             out("rhox Torinubar: In the QueryShouldWaylayCaravan listener")
@@ -1143,7 +1150,12 @@ local function rhox_torinubar_start_listeners()
         "WorldStartRound",
         true,
         function(context)
-            rhox_torinubar_adjust_end_node_values_for_demand();
+            if cm:get_faction(torinubar_faction_key):is_human() then
+                --run after vanilla and the other caravan mods, so the player's demand value is the one that stays on the region
+                cm:callback(function() rhox_torinubar_adjust_end_node_values_for_demand() end, 0.5);
+            else
+                rhox_torinubar_adjust_end_node_values_for_demand();
+            end
         end,
         true
     );

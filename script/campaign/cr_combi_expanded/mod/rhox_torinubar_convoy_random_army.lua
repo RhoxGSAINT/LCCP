@@ -93,7 +93,7 @@ random_army_manager:add_mandatory_unit("rhox_torinubar_nor_norsca_qb1_med_a", "w
 random_army_manager:add_mandatory_unit("rhox_torinubar_nor_norsca_qb1_med_a", "wh_main_nor_mon_chaos_trolls", 2);
 random_army_manager:add_mandatory_unit("rhox_torinubar_nor_norsca_qb1_med_a", "wh_dlc08_nor_mon_war_mammoth_0", 1);
 
-random_army_manager:add_unit("rhox_torinubar_nor_norsca_qb1_med_a", "wh_dlc08_nor_cav_marauder_warwolves_chariot_0", 1);
+random_army_manager:add_unit("rhox_torinubar_nor_norsca_qb1_med_a", "wh_dlc08_nor_veh_marauder_warwolves_chariot_0", 1);
 random_army_manager:add_unit("rhox_torinubar_nor_norsca_qb1_med_a", "wh_dlc08_nor_mon_skinwolves_1", 1);
 
 
@@ -129,7 +129,7 @@ random_army_manager:add_mandatory_unit("rhox_torinubar_nor_norsca_qb1_med_b", "w
 random_army_manager:add_mandatory_unit("rhox_torinubar_nor_norsca_qb1_med_b", "wh_main_nor_mon_chaos_trolls", 2);
 
 random_army_manager:add_unit("rhox_torinubar_nor_norsca_qb1_med_b", "wh_dlc08_nor_mon_war_mammoth_0", 2);
-random_army_manager:add_unit("rhox_torinubar_nor_norsca_qb1_med_b", "wh_dlc08_nor_cav_marauder_warwolves_chariot_0", 1);
+random_army_manager:add_unit("rhox_torinubar_nor_norsca_qb1_med_b", "wh_dlc08_nor_veh_marauder_warwolves_chariot_0", 1);
 random_army_manager:add_unit("rhox_torinubar_nor_norsca_qb1_med_b", "wh_dlc08_nor_mon_skinwolves_1", 1);
 
 --high 15
@@ -140,7 +140,7 @@ random_army_manager:add_mandatory_unit("rhox_torinubar_def_dark_elves_qb1_high_a
 random_army_manager:add_mandatory_unit("rhox_torinubar_def_dark_elves_qb1_high_a", "wh2_main_def_inf_har_ganeth_executioners_0", 2);
 random_army_manager:add_mandatory_unit("rhox_torinubar_def_dark_elves_qb1_high_a", "wh2_main_def_inf_black_guard_0", 2);
 
-random_army_manager:add_unit("rhox_torinubar_def_dark_elves_qb1_high_a", "wh2_main_def_mon_war_hydra_0", 1);
+random_army_manager:add_unit("rhox_torinubar_def_dark_elves_qb1_high_a", "wh2_main_def_mon_war_hydra", 1);
 random_army_manager:add_unit("rhox_torinubar_def_dark_elves_qb1_high_a", "wh2_dlc10_def_mon_kharibdyss_0", 1);
 random_army_manager:add_unit("rhox_torinubar_def_dark_elves_qb1_high_a", "wh2_main_def_mon_black_dragon", 1);
 random_army_manager:add_unit("rhox_torinubar_def_dark_elves_qb1_high_a", "wh2_dlc14_def_veh_bloodwrack_shrine_0", 1);
@@ -169,7 +169,7 @@ random_army_manager:add_unit("rhox_torinubar_nor_norsca_qb1_high_a", "wh_dlc08_n
 random_army_manager:add_unit("rhox_torinubar_nor_norsca_qb1_high_a", "wh_dlc08_nor_mon_war_mammoth_1", 1);
 random_army_manager:add_unit("rhox_torinubar_nor_norsca_qb1_high_a", "wh_dlc08_nor_mon_war_mammoth_2", 1);
 random_army_manager:add_unit("rhox_torinubar_nor_norsca_qb1_high_a", "wh_dlc08_nor_feral_manticore", 1);
-random_army_manager:add_unit("rhox_torinubar_nor_norsca_qb1_high_a", "wh_dlc08_nor_cav_marauder_warwolves_chariot_0", 1);
+random_army_manager:add_unit("rhox_torinubar_nor_norsca_qb1_high_a", "wh_dlc08_nor_veh_marauder_warwolves_chariot_0", 1);
 random_army_manager:add_unit("rhox_torinubar_nor_norsca_qb1_high_a", "wh_dlc08_nor_mon_skinwolves_1", 1);
 
 
@@ -179,7 +179,7 @@ random_army_manager:add_mandatory_unit("rhox_torinubar_def_dark_elves_qb1_high_b
 random_army_manager:add_mandatory_unit("rhox_torinubar_def_dark_elves_qb1_high_b", "wh2_main_def_inf_har_ganeth_executioners_0", 4);
 random_army_manager:add_mandatory_unit("rhox_torinubar_def_dark_elves_qb1_high_b", "wh2_main_def_inf_black_guard_0", 4);
 
-random_army_manager:add_unit("rhox_torinubar_def_dark_elves_qb1_high_b", "wh2_main_def_mon_war_hydra_0", 1);
+random_army_manager:add_unit("rhox_torinubar_def_dark_elves_qb1_high_b", "wh2_main_def_mon_war_hydra", 1);
 random_army_manager:add_unit("rhox_torinubar_def_dark_elves_qb1_high_b", "wh2_dlc10_def_mon_kharibdyss_0", 1);
 random_army_manager:add_unit("rhox_torinubar_def_dark_elves_qb1_high_b", "wh2_dlc10_def_inf_sisters_of_slaughter", 2);
 random_army_manager:add_unit("rhox_torinubar_def_dark_elves_qb1_high_b", "wh2_dlc14_def_veh_bloodwrack_shrine_0", 1);
